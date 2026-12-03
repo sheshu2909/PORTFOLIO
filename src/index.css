@@ -1,0 +1,186 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  #top {
+    scroll-margin-top: 0;
+  }
+
+  body {
+    @apply bg-ink text-mist font-sans antialiased;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    background-color: #0b0907;
+  }
+
+  h1,
+  h2,
+  h3,
+  .project-title {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  button,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  ::selection {
+    background: rgba(156, 58, 16, 0.95);
+    color: #f2e8d5;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #e8793f;
+    outline-offset: 3px;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0907;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #9c3a10, #e6d6bc);
+    border-radius: 999px;
+    border: 2px solid #0b0907;
+  }
+}
+
+@layer components {
+  .text-gradient {
+    background: linear-gradient(180deg, #8a7862 0%, #f2e8d5 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Dark ink text keeps >= 5.3:1 contrast across the whole gradient (WCAG AA). */
+  .bg-gradient-primary {
+    background: linear-gradient(135deg, #e8793f 0%, #d8611f 55%, #d4652a 100%);
+  }
+
+  .bg-gradient-sage {
+    background: linear-gradient(135deg, #a9b18a 0%, #7e8f5a 55%, #5f6e43 100%);
+  }
+
+  .text-gradient-light {
+    background: linear-gradient(180deg, #1c1610 0%, #8a7862 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .container-site {
+    @apply mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12;
+  }
+}
+
+/* Fluid display typography helper */
+.font-fluid-sm {
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+/* Variable-weight interaction for project titles and navigation links */
+.project-title,
+.nav-link {
+  font-variation-settings: "wght" 400;
+  transition:
+    font-variation-settings 0.3s ease,
+    color 0.3s ease;
+}
+
+.project-card:hover .project-title,
+.nav-link:hover,
+.nav-link:focus-visible {
+  font-variation-settings: "wght" 800;
+}
+
+/* Hide horizontal overflow anywhere */
+#root {
+  overflow-x: clip;
+}
+
+/* Keyboard-only skip link */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: #f2e8d5;
+  color: #0b0907;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transform: translateY(-200%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+#main-content:focus-visible {
+  outline: none;
+}
+
+/* 3D visual keyframes */
+@keyframes spinZ {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .project-title,
+  .nav-link {
+    transition: none;
+  }
+}
