@@ -1,0 +1,279 @@
+{
+  "site": {
+    "name": "Sheshuraaj D",
+    "title": "Sheshuraaj D — Portfolio",
+    "description": "Selected student projects and current areas of study in cybersecurity, networks and computer systems."
+  },
+
+  "nav": [
+    { "label": "Work", "href": "#work" },
+    { "label": "Profile", "href": "#profile" },
+    { "label": "Learning", "href": "#capabilities" },
+    { "label": "Direction", "href": "#focus" },
+    { "label": "Connect", "href": "#contact" }
+  ],
+
+  "hero": {
+    "status": {
+      "label": "First year",
+      "note": "Currently in progress"
+    },
+    "headline": "Learning<br>the <em>systems</em><br>underneath.",
+    "description": "I am a <strong>first-year cybersecurity student</strong> building my foundation in networks, operating systems, programming and encryption through coursework and small practical projects.",
+    "buttons": [
+      { "label": "Explore my work", "href": "#work" },
+      { "label": "Connect", "href": "#contact" }
+    ],
+    "facts": [
+      { "label": "Course area", "value": "Cybersecurity" },
+      { "label": "Current stage", "value": "First year, in progress" },
+      { "label": "Interests", "value": "Networks · Systems · Security" },
+      { "label": "Approach", "value": "Learn, build, document" }
+    ]
+  },
+
+  "work": {
+    "label": "01 — Student work",
+    "heading": "Projects and experiments"
+  },
+
+  "projects": [
+    {
+      "number": "i.",
+      "title": "Campus Complaint Tracker",
+      "category": "Student platform · Web",
+      "status": "Project",
+      "sections": [
+        {
+          "heading": "The idea",
+          "text": "A digital system through which students can submit campus complaints and check their status instead of relying on verbal communication or paper records."
+        },
+        {
+          "heading": "What I explored",
+          "text": "Student and administrator roles, record status, simple access control and the information needed to track a complaint from submission to resolution."
+        },
+        {
+          "heading": "What I learned",
+          "text": "A useful application needs more than an interface. User roles, record ownership and status changes must be planned before building the screens."
+        }
+      ],
+      "link": { "label": "Connect about this project", "href": "#contact" },
+      "details": [
+        { "label": "Type", "value": "Student project" },
+        { "label": "Role", "value": "Planning and development" },
+        { "label": "Focus", "value": "Workflow design" },
+        { "label": "Users", "value": "Students and administrators" }
+      ],
+      "tagsLabel": "Areas explored",
+      "tags": [
+        "Complaint submission",
+        "Status tracking",
+        "Admin workflow",
+        "User roles"
+      ]
+    },
+    {
+      "number": "ii.",
+      "title": "Adaptive Encryption Study",
+      "category": "Security · Concept study",
+      "status": "Exploration",
+      "sections": [
+        {
+          "heading": "The question",
+          "text": "How can different types of encryption serve different requirements, and what responsibilities exist beyond choosing an algorithm?"
+        },
+        {
+          "heading": "What I explored",
+          "text": "The basic differences between symmetric and asymmetric encryption, key exchange, key storage and why hybrid approaches are used in practical systems."
+        },
+        {
+          "heading": "What I learned",
+          "text": "Encryption is not only about selecting an algorithm. How keys are created, shared, stored and replaced is also part of the security design."
+        }
+      ],
+      "link": { "label": "Connect about this study", "href": "#contact" },
+      "details": [
+        { "label": "Type", "value": "Concept study" },
+        { "label": "Level", "value": "Early exploration" },
+        { "label": "Area", "value": "Applied cryptography" },
+        { "label": "Status", "value": "Ongoing learning" }
+      ],
+      "tagsLabel": "Topics studied",
+      "tags": [
+        "Symmetric encryption",
+        "Asymmetric encryption",
+        "Key exchange",
+        "Key lifecycle"
+      ]
+    },
+    {
+      "number": "iii.",
+      "title": "RFID Attendance Prototype",
+      "category": "Hardware · Automation",
+      "status": "Prototype",
+      "sections": [
+        {
+          "heading": "The idea",
+          "text": "A simple attendance prototype in which an RFID scan creates a timestamped digital record, reducing manual entry."
+        },
+        {
+          "heading": "What I explored",
+          "text": "RFID identification, event capture and sending structured scan information into a Google Sheets record."
+        },
+        {
+          "heading": "What I learned",
+          "text": "A physical token does not automatically prove identity. RFID systems also have to consider copied tags, unauthorised scans and access to stored attendance data."
+        }
+      ],
+      "link": { "label": "Connect about this prototype", "href": "#contact" },
+      "details": [
+        { "label": "Type", "value": "Hardware prototype" },
+        { "label": "Area", "value": "Automation" },
+        { "label": "Output", "value": "Digital attendance record" },
+        { "label": "Interface", "value": "Google Sheets" }
+      ],
+      "tagsLabel": "Areas explored",
+      "tags": [
+        "RFID scanning",
+        "Event capture",
+        "Record automation",
+        "Physical security"
+      ]
+    }
+  ],
+
+  "profile": {
+    "label": "02 — Profile",
+    "heading": "Where I am now",
+    "quote": "I am at the beginning, so my focus is on building a <em>strong technical foundation</em> rather than collecting long lists of tools.",
+    "paragraphs": [
+      "I am a first-year cybersecurity student, and my first academic year is still in progress.",
+      "I am learning the fundamentals of computer networks, operating systems, programming and information security. My projects help me turn classroom concepts into practical experiments.",
+      "This portfolio is a record of what I have studied, what I have built so far and how my understanding develops over time."
+    ],
+    "facts": [
+      { "label": "Academic stage", "value": "Year one" },
+      { "label": "Status", "value": "In progress" },
+      { "label": "Primary goal", "value": "Foundations" }
+    ]
+  },
+
+  "learning": {
+    "label": "03 — Learning",
+    "heading": "Current areas of study",
+    "groups": [
+      {
+        "title": "Networking",
+        "areas": [
+          { "name": "TCP/IP and OSI model", "level": "Learning" },
+          { "name": "IP addressing and subnetting", "level": "Learning" },
+          { "name": "Routing and switching concepts", "level": "Foundation" },
+          { "name": "Network topology design", "level": "Exploring" }
+        ]
+      },
+      {
+        "title": "Cybersecurity",
+        "areas": [
+          { "name": "Information security principles", "level": "Learning" },
+          { "name": "Basic encryption concepts", "level": "Foundation" },
+          { "name": "Authentication and access control", "level": "Foundation" },
+          { "name": "Threat modelling", "level": "Exploring" }
+        ]
+      },
+      {
+        "title": "Computer Systems",
+        "areas": [
+          { "name": "Operating system concepts", "level": "Learning" },
+          { "name": "Processes and scheduling", "level": "Foundation" },
+          { "name": "Memory management concepts", "level": "Foundation" },
+          { "name": "Linux command line", "level": "Exploring" }
+        ]
+      },
+      {
+        "title": "Tools and Programming",
+        "areas": [
+          { "name": "C programming", "level": "Learning" },
+          { "name": "Python", "level": "Exploring" },
+          { "name": "Git, GitHub and VS Code", "level": "Exploring" },
+          { "name": "Cisco Packet Tracer", "level": "Learning" }
+        ]
+      }
+    ],
+    "note": "Learning means the topic is part of my current study. Foundation means I understand the introductory concepts. Exploring means I have started practising but still need more experience."
+  },
+
+  "direction": {
+    "label": "04 — Direction",
+    "heading": "What I am learning next",
+    "items": [
+      {
+        "number": "i.",
+        "title": "Network fundamentals",
+        "text": "Addressing, protocols, switching, routing and how data moves between devices, before moving into advanced security topics."
+      },
+      {
+        "number": "ii.",
+        "title": "Linux and systems",
+        "text": "Getting comfortable with the command line, file permissions, processes, services and system administration basics."
+      },
+      {
+        "number": "iii.",
+        "title": "Programming practice",
+        "text": "Writing more small programs in C and Python to improve problem solving and understand how software interacts with the system."
+      },
+      {
+        "number": "iv.",
+        "title": "Security principles",
+        "text": "Authentication, access control, encryption, common threats and the basic thinking needed to analyse security risks."
+      }
+    ]
+  },
+
+  "contact": {
+    "heading": "Learn.<br>Build. <em>Improve.</em>",
+    "text": "I am open to connecting with other students, developers and cybersecurity learners. Choose any icon to reach me.",
+    "panelTitle": "Reach me through",
+    "links": [
+      {
+        "label": "Email",
+        "href": "mailto:sheshu2909@gmail.com",
+        "ariaLabel": "Send an email to sheshu2909@gmail.com",
+        "icon": "mail",
+        "newTab": false
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com/in/sheshuraaj",
+        "ariaLabel": "Open LinkedIn profile, sheshuraaj",
+        "icon": "linkedin",
+        "newTab": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/sheshu2909",
+        "ariaLabel": "Open GitHub profile, sheshu2909",
+        "icon": "github",
+        "newTab": true
+      },
+      {
+        "label": "Phone",
+        "href": "tel:+919003331392",
+        "ariaLabel": "Call +91 90033 31392",
+        "icon": "phone",
+        "newTab": false
+      },
+      {
+        "label": "WhatsApp",
+        "href": "https://wa.me/919003331392",
+        "ariaLabel": "Open WhatsApp chat with +91 90033 31392",
+        "icon": "whatsapp",
+        "newTab": true
+      },
+      }
+  },
+
+  "footer": {
+    "note": "First year · In progress",
+    "backToTop": "Back to top ↑"
+  }
+}
