@@ -57,7 +57,6 @@
           "text": "A useful application needs more than an interface. User roles, record ownership and status changes must be planned before building the screens."
         }
       ],
-      "link": { "label": "Connect about this project", "href": "#contact" },
       "details": [
         { "label": "Type", "value": "Student project" },
         { "label": "Role", "value": "Planning and development" },
@@ -91,7 +90,6 @@
           "text": "Encryption is not only about selecting an algorithm. How keys are created, shared, stored and replaced is also part of the security design."
         }
       ],
-      "link": { "label": "Connect about this study", "href": "#contact" },
       "details": [
         { "label": "Type", "value": "Concept study" },
         { "label": "Level", "value": "Early exploration" },
@@ -125,7 +123,6 @@
           "text": "A physical token does not automatically prove identity. RFID systems also have to consider copied tags, unauthorised scans and access to stored attendance data."
         }
       ],
-      "link": { "label": "Connect about this prototype", "href": "#contact" },
       "details": [
         { "label": "Type", "value": "Hardware prototype" },
         { "label": "Area", "value": "Automation" },
