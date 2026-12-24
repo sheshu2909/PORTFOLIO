@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sheshuraaj D — Portfolio</title>
-<meta name="description" content="Selected student projects and current areas of study in cybersecurity, networks and computer systems.">
+<title>Sheshuraaj D — Cybersecurity Student Portfolio</title>
+<meta name="description" content="Sheshuraaj D — first-year cybersecurity student portfolio. Student projects and learning journey in networks, systems and security.">
 <link rel="canonical" href="https://sheshuraaj.vercel.app/">
 <link rel="icon" href="/logo-tab.png" type="image/png">
 <link rel="shortcut icon" href="/logo-tab.png">
 <link rel="apple-touch-icon" href="/logo-touch.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#0b0b0c">
-<meta property="og:title" content="Sheshuraaj D — Portfolio">
-<meta property="og:description" content="Selected student projects and current areas of study in cybersecurity, networks and computer systems.">
+<meta property="og:title" content="Sheshuraaj D — Cybersecurity Student Portfolio">
+<meta property="og:description" content="Sheshuraaj D — first-year cybersecurity student portfolio. Student projects and learning journey in networks, systems and security.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sheshuraaj.vercel.app/">
 <meta property="og:image" content="https://sheshuraaj.vercel.app/og-image.jpg">
+<meta property="og:image:alt" content="Sheshuraaj D — cybersecurity student portfolio">
+<meta property="og:site_name" content="Sheshuraaj D — Portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sheshuraaj D — Cybersecurity Student Portfolio">
+<meta name="twitter:description" content="Sheshuraaj D — first-year cybersecurity student portfolio. Student projects and learning journey in networks, systems and security.">
+<meta name="twitter:image" content="https://sheshuraaj.vercel.app/og-image.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,6 +31,62 @@
 <noscript>
 <link rel="stylesheet" href="nojs.css">
 </noscript>
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script>
+  (function(){
+    try{
+      var saved = localStorage.getItem("theme");
+      if(saved === "ink" || saved === "paper"){
+        document.documentElement.setAttribute("data-theme", saved);
+      }else if(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches){
+        document.documentElement.setAttribute("data-theme", "ink");
+      }
+    }catch(e){}
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sheshuraaj D",
+  "url": "https://sheshuraaj.vercel.app/",
+  "image": "https://sheshuraaj.vercel.app/og-image.jpg",
+  "jobTitle": "Cybersecurity Student",
+  "description": "First-year cybersecurity student building foundations in networks, operating systems, programming and security.",
+  "knowsAbout": ["Cybersecurity", "Computer Networks", "Operating Systems", "Programming", "Encryption"],
+  "sameAs": [
+    "https://www.linkedin.com/in/sheshuraaj/",
+    "https://github.com/sheshu2909"
+  ],
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Campus Complaint Tracker",
+      "description": "A student complaint platform with status tracking and an admin workflow."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Adaptive Encryption Study",
+      "description": "A concept study of symmetric, asymmetric and hybrid encryption."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "RFID Attendance Prototype",
+      "description": "An RFID attendance prototype that writes timestamped records to Google Sheets."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "HydroScope",
+      "description": "A browser tool that turns water-meter CSV files into validated consumption totals, anomaly flags and a full report."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "NodeWatch",
+      "description": "A local hotspot monitor that shows adapter throughput and connected devices, and flags new devices and traffic spikes."
+    }
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -115,7 +177,7 @@
   </div>
 </section>
 
-<section id="work">
+<section id="work" aria-label="Student work">
   <div class="wrap">
     <div class="section-heading reveal">
       <span class="label mono" data-content="work.label">01 — Student work</span>
@@ -135,6 +197,7 @@
         <div class="project-body" id="project-one">
           <div class="project-content">
             <div class="project-copy">
+              <p class="project-outcome" data-content="projects.0.outcome">Turns student complaints into a trackable submission-to-resolution workflow.</p>
               <h3 data-content="projects.0.sections.0.heading">The idea</h3>
               <p data-content="projects.0.sections.0.text">A digital system through which students can submit campus complaints and check their status instead of relying on verbal communication or paper records.</p>
 
@@ -189,6 +252,7 @@
         <div class="project-body" id="project-two">
           <div class="project-content">
             <div class="project-copy">
+              <p class="project-outcome" data-content="projects.1.outcome">Maps how symmetric, asymmetric and hybrid encryption fit different security needs.</p>
               <h3 data-content="projects.1.sections.0.heading">The question</h3>
               <p data-content="projects.1.sections.0.text">How can different types of encryption serve different requirements, and what responsibilities exist beyond choosing an algorithm?</p>
 
@@ -243,6 +307,7 @@
         <div class="project-body" id="project-three">
           <div class="project-content">
             <div class="project-copy">
+              <p class="project-outcome" data-content="projects.2.outcome">Records attendance from an RFID scan into a timestamped Google Sheet.</p>
               <h3 data-content="projects.2.sections.0.heading">The idea</h3>
               <p data-content="projects.2.sections.0.text">A simple attendance prototype in which an RFID scan creates a timestamped digital record, reducing manual entry.</p>
 
@@ -284,11 +349,123 @@
           </div>
         </div>
       </article>
+
+      <article class="project reveal" aria-expanded="false">
+        <button class="project-heading" type="button" aria-controls="project-four" aria-expanded="false">
+          <span class="project-number" data-content="projects.3.number">iv.</span>
+          <span class="project-title" data-content="projects.3.title">HydroScope</span>
+          <span class="project-category" data-content="projects.3.category">Numerical methods · Web</span>
+          <span class="project-status" data-content="projects.3.status">Project</span>
+          <span class="project-toggle" aria-hidden="true"><span></span></span>
+        </button>
+
+        <div class="project-body" id="project-four">
+          <div class="project-content">
+            <div class="project-copy">
+              <p class="project-outcome" data-content="projects.3.outcome">Turns water-meter CSV files into validated consumption totals, anomaly flags and a full report.</p>
+              <h3 data-content="projects.3.sections.0.heading">The idea</h3>
+              <p data-content="projects.3.sections.0.text">A browser tool that reads water flow and meter CSV files and estimates total water use with numerical integration instead of adding values by hand.</p>
+
+              <h3 data-content="projects.3.sections.1.heading">What I explored</h3>
+              <p data-content="projects.3.sections.1.text">The composite trapezoidal rule and Simpson's 1/3 rule, unit conversion, row validation, rule-based anomaly flags, a data-quality score and PDF and CSV report export.</p>
+
+              <h3 data-content="projects.3.sections.2.heading">What I learned</h3>
+              <p data-content="projects.3.sections.2.text">A numerical estimate depends on how often the data is sampled. A good tool states its assumptions and refuses a calculation when the data cannot support it.</p>
+
+            </div>
+
+            <div class="project-details">
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.3.details.0.label">Type</div>
+                <div class="detail-value" data-content="projects.3.details.0.value">Engineering project</div>
+              </div>
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.3.details.1.label">Course</div>
+                <div class="detail-value" data-content="projects.3.details.1.value">Numerical Methods</div>
+              </div>
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.3.details.2.label">Built with</div>
+                <div class="detail-value" data-content="projects.3.details.2.value">React, TypeScript, Vite</div>
+              </div>
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.3.details.3.label">Output</div>
+                <div class="detail-value" data-content="projects.3.details.3.value">Water Analysis Report</div>
+              </div>
+              <div class="detail-cell full">
+                <div class="detail-label" data-content="projects.3.tagsLabel">Areas explored</div>
+                <div class="tags" data-tags="projects.3.tags">
+                  <span class="tag">CSV validation</span>
+                  <span class="tag">Trapezoidal rule</span>
+                  <span class="tag">Simpson's 1/3 rule</span>
+                  <span class="tag">Anomaly detection</span>
+                  <span class="tag">Report export</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" aria-expanded="false">
+        <button class="project-heading" type="button" aria-controls="project-five" aria-expanded="false">
+          <span class="project-number" data-content="projects.4.number">v.</span>
+          <span class="project-title" data-content="projects.4.title">NodeWatch</span>
+          <span class="project-category" data-content="projects.4.category">Computer Networks · Network monitoring</span>
+          <span class="project-status" data-content="projects.4.status">Project</span>
+          <span class="project-toggle" aria-hidden="true"><span></span></span>
+        </button>
+
+        <div class="project-body" id="project-five">
+          <div class="project-content">
+            <div class="project-copy">
+              <p class="project-outcome" data-content="projects.4.outcome">Shows this computer's hotspot traffic live and flags new devices, spikes and open networks.</p>
+              <h3 data-content="projects.4.sections.0.heading">The idea</h3>
+              <p data-content="projects.4.sections.0.text">A local monitor for a mobile hotspot. It shows the connected devices as a topology, the real Wi-Fi adapter speed over the last 60 seconds, and a short list of threats seen during the session.</p>
+
+              <h3 data-content="projects.4.sections.1.heading">What I explored</h3>
+              <p data-content="projects.4.sections.1.text">Reading Wi-Fi adapter counters, finding devices on the local subnet with pings and ARP, reading the DNS cache and open TCP connections, and simple rules for new devices, outbound spikes and open networks.</p>
+
+              <h3 data-content="projects.4.sections.2.heading">What I learned</h3>
+              <p data-content="projects.4.sections.2.text">A local probe can see a lot with no admin rights and no packet capture. It shows only this computer's connections and tells when other devices join, not what they send.</p>
+
+            </div>
+
+            <div class="project-details">
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.4.details.0.label">Type</div>
+                <div class="detail-value" data-content="projects.4.details.0.value">Course project</div>
+              </div>
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.4.details.1.label">Course</div>
+                <div class="detail-value" data-content="projects.4.details.1.value">Computer Networks</div>
+              </div>
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.4.details.2.label">Built with</div>
+                <div class="detail-value" data-content="projects.4.details.2.value">HTML, CSS, JavaScript, PowerShell</div>
+              </div>
+              <div class="detail-cell">
+                <div class="detail-label" data-content="projects.4.details.3.label">Output</div>
+                <div class="detail-value" data-content="projects.4.details.3.value">Live hotspot monitor</div>
+              </div>
+              <div class="detail-cell full">
+                <div class="detail-label" data-content="projects.4.tagsLabel">Areas explored</div>
+                <div class="tags" data-tags="projects.4.tags">
+                  <span class="tag">Hotspot topology</span>
+                  <span class="tag">Adapter throughput</span>
+                  <span class="tag">Device sweep</span>
+                  <span class="tag">Threat rules</span>
+                  <span class="tag">Local-only probe</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="profile">
+<section id="profile" aria-label="Profile">
   <div class="wrap">
     <div class="section-heading reveal">
       <span class="label mono" data-content="profile.label">02 — Profile</span>
@@ -324,7 +501,7 @@
   </div>
 </section>
 
-<section id="capabilities">
+<section id="capabilities" aria-label="Learning">
   <div class="wrap">
     <div class="section-heading reveal">
       <span class="label mono" data-content="learning.label">03 — Learning</span>
@@ -369,7 +546,7 @@
   </div>
 </section>
 
-<section id="focus">
+<section id="focus" aria-label="Direction">
   <div class="wrap">
     <div class="section-heading reveal">
       <span class="label mono" data-content="direction.label">04 — Direction</span>
@@ -404,7 +581,7 @@
   </div>
 </section>
 
-<section class="contact" id="contact">
+<section class="contact" id="contact" aria-label="Contact">
   <div class="wrap">
     <div class="contact-grid">
       <div class="contact-copy reveal">

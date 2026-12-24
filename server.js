@@ -11,6 +11,12 @@ function getContentType(filePath) {
   if (ext === '.css') return 'text/css';
   if (ext === '.js') return 'application/javascript';
   if (ext === '.json') return 'application/json';
+  if (ext === '.xml') return 'application/xml';
+  if (ext === '.txt') return 'text/plain';
+  if (ext === '.webmanifest') return 'application/manifest+json';
+  if (ext === '.png') return 'image/png';
+  if (ext === '.jpg' || ext === '.jpeg') return 'image/jpeg';
+  if (ext === '.svg') return 'image/svg+xml';
   return 'text/plain';
 }
 
@@ -32,7 +38,7 @@ http.createServer(function(req, res) {
   const ext = path.extname(filePath).toLowerCase();
 
   // If .js file, serve it
-  if (['.js', '.css', '.html', '.json'].includes(ext)) {
+  if (['.js', '.css', '.html', '.json', '.xml', '.txt', '.webmanifest', '.png', '.jpg', '.jpeg', '.svg'].includes(ext)) {
     serveFile(res, filePath);
   } else {
     res.writeHead(404);

@@ -1,8 +1,8 @@
 {
   "site": {
     "name": "Sheshuraaj D",
-    "title": "Sheshuraaj D — Portfolio",
-    "description": "Selected student projects and current areas of study in cybersecurity, networks and computer systems."
+    "title": "Sheshuraaj D — Cybersecurity Student Portfolio",
+    "description": "Sheshuraaj D — first-year cybersecurity student portfolio. Student projects and learning journey in networks, systems and security."
   },
 
   "nav": [
@@ -43,6 +43,7 @@
       "title": "Campus Complaint Tracker",
       "category": "Student platform · Web",
       "status": "Project",
+      "outcome": "Turns student complaints into a trackable submission-to-resolution workflow.",
       "sections": [
         {
           "heading": "The idea",
@@ -76,6 +77,7 @@
       "title": "Adaptive Encryption Study",
       "category": "Security · Concept study",
       "status": "Exploration",
+      "outcome": "Maps how symmetric, asymmetric and hybrid encryption fit different security needs.",
       "sections": [
         {
           "heading": "The question",
@@ -109,6 +111,7 @@
       "title": "RFID Attendance Prototype",
       "category": "Hardware · Automation",
       "status": "Prototype",
+      "outcome": "Records attendance from an RFID scan into a timestamped Google Sheet.",
       "sections": [
         {
           "heading": "The idea",
@@ -135,6 +138,76 @@
         "Event capture",
         "Record automation",
         "Physical security"
+      ]
+    },
+    {
+      "number": "iv.",
+      "title": "HydroScope",
+      "category": "Numerical methods · Web",
+      "status": "Project",
+      "outcome": "Turns water-meter CSV files into validated consumption totals, anomaly flags and a full report.",
+      "sections": [
+        {
+          "heading": "The idea",
+          "text": "A browser tool that reads water flow and meter CSV files and estimates total water use with numerical integration instead of adding values by hand."
+        },
+        {
+          "heading": "What I explored",
+          "text": "The composite trapezoidal rule and Simpson's 1/3 rule, unit conversion, row validation, rule-based anomaly flags, a data-quality score and PDF and CSV report export."
+        },
+        {
+          "heading": "What I learned",
+          "text": "A numerical estimate depends on how often the data is sampled. A good tool states its assumptions and refuses a calculation when the data cannot support it."
+        }
+      ],
+      "details": [
+        { "label": "Type", "value": "Engineering project" },
+        { "label": "Course", "value": "Numerical Methods" },
+        { "label": "Built with", "value": "React, TypeScript, Vite" },
+        { "label": "Output", "value": "Water Analysis Report" }
+      ],
+      "tagsLabel": "Areas explored",
+      "tags": [
+        "CSV validation",
+        "Trapezoidal rule",
+        "Simpson's 1/3 rule",
+        "Anomaly detection",
+        "Report export"
+      ]
+    },
+    {
+      "number": "v.",
+      "title": "NodeWatch",
+      "category": "Computer Networks · Network monitoring",
+      "status": "Project",
+      "outcome": "Shows this computer's hotspot traffic live and flags new devices, spikes and open networks.",
+      "sections": [
+        {
+          "heading": "The idea",
+          "text": "A local monitor for a mobile hotspot. It shows the connected devices as a topology, the real Wi-Fi adapter speed over the last 60 seconds, and a short list of threats seen during the session."
+        },
+        {
+          "heading": "What I explored",
+          "text": "Reading Wi-Fi adapter counters, finding devices on the local subnet with pings and ARP, reading the DNS cache and open TCP connections, and simple rules for new devices, outbound spikes and open networks."
+        },
+        {
+          "heading": "What I learned",
+          "text": "A local probe can see a lot with no admin rights and no packet capture. It shows only this computer's connections and tells when other devices join, not what they send."
+        }
+      ],
+      "details": [
+        { "label": "Type", "value": "Course project" },
+        { "label": "Course", "value": "Computer Networks" },
+        { "label": "Built with", "value": "HTML, CSS, JavaScript, PowerShell" },
+        { "label": "Output", "value": "Live hotspot monitor" }
+      ],
+      "tagsLabel": "Areas explored",
+      "tags": [
+        "Hotspot topology",
+        "Adapter throughput",
+        "Device sweep",
+        "Threat rules",
+        "Local-only probe"
       ]
     }
   ],
@@ -265,8 +338,8 @@
         "ariaLabel": "Open WhatsApp chat with +91 90033 31392",
         "icon": "whatsapp",
         "newTab": true
-      },
       }
+    ]
   },
 
   "footer": {
